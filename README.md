@@ -6,7 +6,7 @@ This repository provides **/IOTCONNECT** assets and documentation for **STM32 Si
 
 ## Start Here
 
-New to this repo? **[Getting Started](GETTING_STARTED_WBA.md)** takes a NUCLEO-WBA55CG or NUCLEO-WBA65RI with a MEMS sensor shield from unboxing to live telemetry on an /IOTCONNECT dashboard. **[Build Setup](BUILD_SETUP.md)** is the one-time toolchain setup for compiling the firmware. **[Developer Guide](DEVELOPER_GUIDE.md)** explains how the uplink decoder works and how to test it.
+New to this repo? **[Getting Started](GETTING_STARTED.md)** takes a NUCLEO-WBA55CG or NUCLEO-WBA65RI with a MEMS sensor shield from unboxing to live telemetry on an /IOTCONNECT dashboard. **[Build Setup](BUILD_SETUP.md)** is the one-time toolchain setup for compiling the firmware. **[Developer Guide](DEVELOPER_GUIDE.md)** explains how the uplink decoder works and how to test it.
 
 **[Download this repository as a ZIP](https://github.com/avnet-iotconnect/iotc-stm32-sidewalk/archive/refs/heads/main.zip)** and extract it — that is all you need to follow the guides. This is a public repository, so the download works for anyone with **no GitHub account and no `git` installation**. If you prefer Git:
 
