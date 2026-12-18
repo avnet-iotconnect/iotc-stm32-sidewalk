@@ -19,11 +19,11 @@ The firmware is built from source — licensing on the upstream SDK and crypto l
 
 Because the data travels over Amazon Sidewalk, your device reaches the cloud through any nearby **Sidewalk gateway** (for example, a compatible Amazon Echo) — no local Wi-Fi credentials are programmed onto the board.
 
-![Amazon Sidewalk device onboarding](https://docs.iotconnect.io/wp-content/uploads/2023/12/image6-1.png)
+![Amazon Sidewalk device onboarding](media/sidewalk-device-onboarding.png)
 
 _Device onboarding: a per-device certificate is provisioned, then the manufacturing data is flashed onto the board._
 
-![Amazon Sidewalk device connectivity](https://docs.iotconnect.io/wp-content/uploads/2023/12/image7.png)
+![Amazon Sidewalk device connectivity](media/sidewalk-device-connectivity.png)
 
 _Device connectivity: the board reaches /IOTCONNECT through a nearby Sidewalk gateway and the AWS backend._
 
@@ -86,7 +86,7 @@ Everything this guide references (templates, decoders, dashboards, and the provi
 
 Your board does **not** join your Wi-Fi. It reaches the cloud through a nearby **Amazon Sidewalk gateway**, such as a compatible Amazon Echo or Ring device. This demo uses **Sidewalk over BLE (Link Type 1)**, so the gateway must support BLE.
 
-![Amazon Echo (4th Gen) Sidewalk gateway](https://docs.iotconnect.io/wp-content/uploads/2023/12/image8.jpg)
+![Amazon Echo (4th Gen) Sidewalk gateway](media/amazon-echo-4th-gen.jpg)
 
 * **Compatible gateways:** see Amazon's [Sidewalk gateways](https://docs.sidewalk.amazon/introduction/sidewalk-gateways.html) page for the current list.
 * **Setup:** make sure **Amazon Sidewalk** and **location services** are enabled for the gateway in the Alexa or Ring app.
@@ -426,7 +426,7 @@ The template ships with three downlink commands that travel from the cloud back 
 
 Open the device's **Command** tab, choose a command (supply the interval value for `SET_INTERVAL`), and send it. The device logs the received opcode on its serial console (`CMD led_on`, `CMD set_interval -> 300 s`).
 
-![Command screen](https://docs.iotconnect.io/wp-content/uploads/2023/12/image6.png)
+![Command screen](media/command-screen.png)
 
 _(Screen: Command)_
 
